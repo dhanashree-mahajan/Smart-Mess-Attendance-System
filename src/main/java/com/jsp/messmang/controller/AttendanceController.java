@@ -9,6 +9,7 @@ import com.jsp.messmang.entity.AttendanceEntity;
 import com.jsp.messmang.service.AttendanceService;
 
 @RestController
+@CrossOrigin(origins = "http://localhost:3000")
 @RequestMapping("/attendance")
 public class AttendanceController {
 

@@ -9,8 +9,9 @@ import com.jsp.messmang.dto.LoginDto;
 import com.jsp.messmang.entity.UserEntity;
 import com.jsp.messmang.service.UserService;
 import jakarta.validation.Valid;
-
+import org.springframework.web.bind.annotation.CrossOrigin;
 @RestController
+@CrossOrigin(origins = "http://localhost:3000")
 @RequestMapping("/users")
 public class UserController {
 
