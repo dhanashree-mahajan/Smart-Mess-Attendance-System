@@ -74,18 +74,13 @@ src
 
 - PostgreSQL
 
-Example Database Name:
-
-```
-smart_mess_db
-```
 
 ## API Testing
 
 You can test all REST APIs using:
 
 - Postman
-- Thunder Client
+
 
 ## Getting Started
 
@@ -95,32 +90,6 @@ You can test all REST APIs using:
 git clone https://github.com/dhanashree-mahajan/Smart-Mess-Management-System-Backend.git
 ```
 
-### Configure Database
-
-Update the database configuration in:
-
-```
-src/main/resources/application.properties
-```
-
-Example:
-
-```properties
-spring.datasource.url=jdbc:postgresql://localhost:5432/smart_mess_db
-spring.datasource.username=your_username
-spring.datasource.password=your_password
-
-spring.jpa.hibernate.ddl-auto=update
-spring.jpa.show-sql=true
-```
-
-### Run the Project
-
-```bash
-mvn spring-boot:run
-```
-
-or run the `SmartMessManagementSystemApplication` class from your IDE.
 
 ## Future Enhancements
 
